@@ -1,0 +1,26 @@
+{
+ "params": {
+  "length": 305.0,
+  "width": 205.0,
+  "height": 94.0,
+  "thickness": 1.6,
+  "hole": 5.08,
+  "buthole": 12.0,
+  "taphole": 3.5052,
+  "holeinset": 6.0,
+  "bendradius": 0.889,
+  "reliefdepth": 2.997
+ },
+ "metaltop": {
+  "volume": 220096.08553537613,
+  "bbox_local": [
+   "-104.989",
+   " -154.989",
+   " -97.378",
+   " 104.989",
+   " 154.989",
+   " 1.6"
+  ]
+ },
+ "_note": "Values from ADVtypeC_paramEnclosure_repaired.FCStd, except taphole (SendCutSend 8-32 tap hole, 0.138in) and holeinset (6.0, keeps tapped tab holes >= 1/2 die width from the bends), changed 2026-11-11 in SOLIDWORKS only."
+}

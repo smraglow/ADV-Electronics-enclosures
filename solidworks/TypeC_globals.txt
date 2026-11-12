@@ -1,0 +1,11 @@
+"length"= 305
+"width"= 205
+"height"= 94
+"sheetthickness"= 1.6
+"bendradius"= 0.889
+"hole"= 5.08
+"taphole"= 3.45
+"holeinset"= 6
+"tablen"= 11
+"flangelen"= 20
+"reliefdepth"= "bendradius" + "sheetthickness" + 0.508
